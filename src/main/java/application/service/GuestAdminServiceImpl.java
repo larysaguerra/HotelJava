@@ -8,7 +8,6 @@ import java.util.List;
 
 public class GuestAdminServiceImpl implements GuestAdminService {
 
-
     private final GuestRepository guestRepository;
 
     public GuestAdminServiceImpl(GuestRepository guestRepository) {
@@ -23,4 +22,5 @@ public class GuestAdminServiceImpl implements GuestAdminService {
     public void deleteGuest(int id) {
 
     }
+
 }
